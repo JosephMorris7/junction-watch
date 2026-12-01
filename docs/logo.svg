@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Junction Watch logo">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2a42"/>
+      <stop offset="1" stop-color="#080d16"/>
+    </linearGradient>
+    <radialGradient id="red"><stop offset="0" stop-color="#ff8f98"/><stop offset="1" stop-color="#e5384d"/></radialGradient>
+    <radialGradient id="amber"><stop offset="0" stop-color="#ffe0a0"/><stop offset="1" stop-color="#ffbc3d"/></radialGradient>
+    <radialGradient id="green"><stop offset="0" stop-color="#a8ffd8"/><stop offset="1" stop-color="#2bd98f"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="url(#tile)" stroke="#2c3a55" stroke-width="2"/>
+  <!-- two roads meeting, seen from above -->
+  <path d="M4 150h248M150 4v248" stroke="#8ab8ff" stroke-opacity="0.14" stroke-width="40"/>
+  <rect x="88" y="34" width="80" height="188" rx="40" fill="#03060b" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+  <g>
+    <circle cx="128" cy="76" r="30" fill="#e5384d" opacity="0.22"/>
+    <circle cx="128" cy="128" r="30" fill="#ffbc3d" opacity="0.2"/>
+    <circle cx="128" cy="180" r="30" fill="#2bd98f" opacity="0.22"/>
+    <circle cx="128" cy="76" r="22" fill="url(#red)"/>
+    <circle cx="128" cy="128" r="22" fill="url(#amber)"/>
+    <circle cx="128" cy="180" r="22" fill="url(#green)"/>
+  </g>
+</svg>

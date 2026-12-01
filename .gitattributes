@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.pt binary
+*.npy binary
+*.woff2 binary
+*.jpg binary
+*.png binary
+web/dist/** linguist-generated=true

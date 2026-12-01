@@ -1,0 +1,19 @@
+# local environment and secrets
+.venv/
+.env
+*.pem
+*.key
+
+# your recordings and results never belong in git
+data/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# downloads and build tools
+web/node_modules/
+__pycache__/
+*.zip
+models/clip_b32_datacomp.ts
+models/*.part

@@ -1,0 +1,10 @@
+.venv
+data
+web/node_modules
+**/__pycache__
+.env
+models/clip_b32_datacomp.ts
+models/*.part
+.git
+.github
+docs
